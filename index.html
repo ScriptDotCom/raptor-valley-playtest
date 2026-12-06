@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raptor Valley — Playtest</title>
+<meta name="description" content="Raptor Valley: an early playtest build of a Cretaceous survival game. You are a Utahraptor on a voxel island.">
+<style>
+  :root { --blue: #1f5fbf; --blue-soft: #e9f1fc; --text: #1c2430; --muted: #5b6676; --line: #dfe5ee; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text); background: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { font-weight: 700; color: var(--blue); text-decoration: none; }
+  header nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; }
+  header nav a:hover { color: var(--blue); }
+  .hero { padding: 48px 0 24px; }
+  h1 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; }
+  .tag { color: var(--muted); margin: 0 0 24px; }
+  .note { background: var(--blue-soft); border-left: 4px solid var(--blue); padding: 14px 18px; border-radius: 6px; margin: 0 0 28px; }
+  .btn { display: inline-block; background: var(--blue); color: #fff; text-decoration: none; padding: 13px 22px; border-radius: 8px; font-weight: 600; }
+  .btn:hover { background: #184d9c; }
+  .small { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  h2 { font-size: 24px; margin: 44px 0 12px; padding-top: 8px; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+  .shots img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .shots img:first-child { grid-column: span 2; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td:first-child { width: 150px; white-space: nowrap; }
+  kbd { display: inline-block; min-width: 24px; padding: 1px 7px; border: 1px solid #c8d2e0; border-bottom-width: 2px; border-radius: 4px; background: #f7f9fc; font: 13px/1.6 ui-monospace, Menlo, Consolas, monospace; text-align: center; }
+  h3 { font-size: 17px; margin: 24px 0 6px; color: var(--blue); }
+  ol, ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 22px 0 40px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) { h1 { font-size: 30px; } .shots { grid-template-columns: 1fr; } .shots img:first-child { grid-column: auto; } td:first-child { width: 110px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Raptor Valley</a>
+    <nav><a href="#about">About</a><a href="#install">Install</a><a href="#controls">How to play</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Raptor Valley — Playtest</h1>
+    <p class="tag">A Cretaceous survival game. You're a young Utahraptor on a voxel island. Windows build, early playtest.</p>
+    <p class="note">Ts is just a test project btw annd im still experimenting on it and kinda figuring out what kinda game to build around this . expect a lot of bugs. thats what the playtest is for</p>
+    <a class="btn" href="https://github.com/ScriptDotCom/raptor-valley-playtest/releases/download/v0.1-playtest/RaptorValley-Playtest-Windows.zip">Download for Windows (zip, ~160 MB)</a>
+    <p class="small">Windows 10/11, 64-bit. A mid-range GPU from the last few years is enough. No installer: unzip and run.</p>
+  </section>
+
+  <div class="shots">
+    <img src="img/fix_cling_1.jpg" alt="A Utahraptor riding on the back of an Iguanodon">
+    <img src="img/fix_cling_2.jpg" alt="A Utahraptor clinging to a Torosaurus">
+    <img src="img/fix_grab2.jpg" alt="Prey held in the raptor's jaws">
+    <img src="img/fix_drag5.jpg" alt="Dragging a carcass">
+    <img src="img/ui_amber_pause.jpg" alt="The pause menu">
+  </div>
+
+  <h2 id="about">What is it?</h2>
+  <p>You start as a juvenile Utahraptor with a mate on a hand-built island of about 4.5 km: grassland, conifer forest, desert and badlands, tundra in the north, a lagoon and a volcano. Everything else lives there too: Iguanodon and Torosaurus herds, Gastonia, Diplodocus, rival Utahraptors, Velociraptor packs, Carcharodontosaurus, Spinosaurus, a Sarcosuchus lurking at the water's edge, pterosaurs and sea reptiles.</p>
+  <p>Hunt, eat and drink to grow from juvenile to adult. Fight rivals, take territories, recruit a pack, build a nest and raise hatchlings. Fights are physical: bites and kicks only land where they really touch, you can leap onto big animals and ride them, and heavy hits throw you as a ragdoll.</p>
+  <p>Nothing here is final: the controls, the balance, even what the game is about may change. The more you report, the better it gets.</p>
+
+  <h2 id="install">Install</h2>
+  <ol>
+    <li>Download the zip and unzip it anywhere (right-click → <em>Extract All</em>). Keep all the files together.</li>
+    <li>Open the folder and run <strong>Raptor Valley.exe</strong>.</li>
+    <li>Windows may show <em>"Windows protected your PC"</em>, because the game isn't code-signed. Click <strong>More info → Run anyway</strong>.</li>
+    <li>Pick a place on the island map (or start at the nest), and play. <kbd>Esc</kbd> pauses; the pause menu has settings, the full control list and Quit.</li>
+  </ol>
+
+  <h2 id="controls">How to play</h2>
+  <p>Keyboard only. The camera follows behind you on its own.</p>
+
+  <h3>Move</h3>
+  <table>
+    <tr><td><kbd>↑</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>↓</kbd></td><td>Up walks forward, Left/Right turn, Down backs away (still facing forward)</td></tr>
+    <tr><td><kbd>Shift</kbd></td><td>Run (uses stamina)</td></tr>
+    <tr><td><kbd>Space</kbd></td><td>Jump (a long leap when running)</td></tr>
+    <tr><td><kbd>B</kbd> (hold)</td><td>Stalk: crouched, slow and quiet</td></tr>
+    <tr><td><kbd>X</kbd> + arrow</td><td>Dodge</td></tr>
+  </table>
+
+  <h3>Fight</h3>
+  <table>
+    <tr><td><kbd>A</kbd></td><td>Bite. Attacks are committed: wind-up, strike, recovery. Strike when you're close enough to touch.</td></tr>
+    <tr><td><kbd>S</kbd></td><td>Sickle-claw kick (needs to be very close; you can't kick the flank of something big)</td></tr>
+    <tr><td><kbd>D</kbd></td><td>Tail sweep</td></tr>
+    <tr><td><kbd>F</kbd></td><td>Pounce at the target (pick one with <kbd>Tab</kbd>)</td></tr>
+    <tr><td><kbd>Z</kbd></td><td>Submit</td></tr>
+  </table>
+
+  <h3>Big prey and small prey</h3>
+  <table>
+    <tr><td><kbd>F</kbd></td><td>Pounce onto an animal too big to pin, then press <kbd>F</kbd> again to <strong>hold on</strong>. Land from behind and you ride its back; from the side you cling to its flank; head-on you hang on its chest (watch the horns).</td></tr>
+    <tr><td><kbd>F</kbd> on "GRIP!"</td><td>While riding, press F when GRIP! shows to brace against each buck. Miss too many and you're thrown.</td></tr>
+    <tr><td><kbd>A</kbd> / <kbd>S</kbd></td><td>Bite / kick while riding</td></tr>
+    <tr><td><kbd>Space</kbd></td><td>Leap off</td></tr>
+    <tr><td>Bite small prey</td><td>You catch it in your jaws: <kbd>A</kbd> crush, <kbd>←</kbd>/<kbd>→</kbd> whip it, <kbd>↓</kbd> slam it, <kbd>Space</kbd> throw it, <kbd>C</kbd> drop or swallow it</td></tr>
+  </table>
+
+  <h3>Survive</h3>
+  <table>
+    <tr><td><kbd>C</kbd></td><td>Rest, feed at a carcass, drink at fresh water</td></tr>
+    <tr><td><kbd>V</kbd> (hold)</td><td>Smell: tracks, scent trails, carcasses and water</td></tr>
+    <tr><td><kbd>J</kbd></td><td>Grab a carcass and drag it (<kbd>↑</kbd>/<kbd>↓</kbd> haul, <kbd>←</kbd>/<kbd>→</kbd> steer, <kbd>J</kbd> let go)</td></tr>
+    <tr><td><kbd>N</kbd></td><td>Nest: N on flat ground scrapes a site; N at ferns, bushes or under trees gathers material; N at the site works it in (6 bundles)</td></tr>
+    <tr><td><kbd>H</kbd> / <kbd>K</kbd></td><td>Groom a packmate / court a mate</td></tr>
+    <tr><td><kbd>M</kbd></td><td>Island map</td></tr>
+  </table>
+
+  <h3>Calls and pack</h3>
+  <table>
+    <tr><td><kbd>Q</kbd> / <kbd>W</kbd></td><td>Hiss / threaten</td></tr>
+    <tr><td><kbd>E</kbd></td><td>Call. Near a rock or a rise you'll bound up onto it first.</td></tr>
+    <tr><td><kbd>R</kbd></td><td>Mark territory</td></tr>
+    <tr><td><kbd>G</kbd> / <kbd>T</kbd></td><td>Friendly call (befriend loners) / warning call</td></tr>
+    <tr><td><kbd>1</kbd>–<kbd>9</kbd></td><td>Pack orders: attack my target, hold, follow, regroup, call off, free hunt, flank, scout, stay hidden</td></tr>
+  </table>
+
+  <h3>Tips</h3>
+  <ul>
+    <li>Eat and drink: you grow over a few in-game days when well fed.</li>
+    <li>Stay out of a Sarcosuchus's stretch of water, and never stand in front of a Torosaurus.</li>
+    <li>Two or more raptors together can bring down big prey: ride it, bleed it, and it collapses.</li>
+    <li>Your progress is saved automatically every 90 seconds and when you quit.</li>
+  </ul>
+
+  <h2>Reporting bugs</h2>
+  <p>Expect a lot. When something breaks, note what you were doing, where on the map (<kbd>M</kbd>) and what you expected, and send it over. Screenshots help a lot.</p>
+</main>
+
+<footer>
+  <div class="wrap">Raptor Valley playtest build v0.1 · a test project, made with Unity · Windows only for now.</div>
+</footer>
+</body>
+</html>
